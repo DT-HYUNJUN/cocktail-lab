@@ -22,7 +22,7 @@
 **Cocktail Lab**은 칵테일을 좋아하는 누구나 손쉽게 칵테일 정보를 찾을 수 있는 서비스입니다.  
 칵테일 이름, 카테고리, 재료 기반으로 원하는 칵테일을 검색하고 상세 정보를 확인할 수 있습니다.
 
-- **배포 URL** : [https://cocktail-recipes-liard.vercel.app](https://cocktail-recipes-liard.vercel.app)
+- **배포 URL** : [https://cocktailab.vercel.app/](https://cocktailab.vercel.app/)
 
 <br />
 
