@@ -48,10 +48,10 @@ jobs:
           exit "$missing"
 
       - name: Pull Vercel project settings
-        run: npx --no-install vercel pull --yes --environment=production
+        run: npx --no-install vercel pull --yes --environment=production --token="$VERCEL_TOKEN"
 
       - name: Build Vercel artifacts
-        run: npx --no-install vercel build --prod
+        run: npx --no-install vercel build --prod --token="$VERCEL_TOKEN"
 
       - name: Deploy to Vercel
-        run: npx --no-install vercel deploy --prebuilt --prod
+        run: npx --no-install vercel deploy --prebuilt --prod --token="$VERCEL_TOKEN"
